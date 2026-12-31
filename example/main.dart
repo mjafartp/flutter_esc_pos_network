@@ -7,6 +7,7 @@ class NetworkPrinter {
     final generator = Generator(PaperSize.mm80, profile);
     List<int> bytes = [];
 
+    bytes += generator.reset();
     bytes += generator.text(
         'Regular: aA bB cC dD eE fF gG hH iI jJ kK lL mM nN oO pP qQ rR sS tT uU vV wW xX yY zZ');
     bytes += generator.text('Special 1: àÀ èÈ éÉ ûÛ üÜ çÇ ôÔ',
